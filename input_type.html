@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Form</title>
+</head>
+<body bgcolor="#eaf2f8">
+
+  <header>
+    <h1><font color="#0f2a44">Student Form</font></h1>
+  </header>
+
+  <hr color="#f2a900" size="4">
+
+  <form>
+    <p>Name: <input type="text" placeholder="Your name"></p>
+    <p>Password: <input type="password"></p>
+    <p>Email: <input type="email" placeholder="you@gmail.com"></p>
+    <p>Mobile: <input type="tel" placeholder="98765 43210"></p>
+    <p>Age: <input type="number"></p>
+    <p>Birth Date: <input type="date"></p>
+    <p>Class Time: <input type="time"></p>
+    <p>Favourite Colour: <input type="color"></p>
+    <p>
+    Marks:
+    <input type="range" name="marks" min="0" max="100" value="50" step="5"
+         oninput="marksValue.value = this.value">
+  <output id="marksValue">50</output>
+</p>
+    <p>Photo: <input type="file"></p>
+    <p>Website: <input type="url" placeholder="https://example.com"></p>
+    <p>Search: <input type="search" placeholder="Search here"></p>
+
+    <h2><font color="#0e7c7b">Gender</font></h2>
+    <label><input type="radio" name="gender" value="male" checked> Male</label>
+    <label><input type="radio" name="gender" value="female"> Female</label>
+
+    <h2><font color="#0e7c7b">Your Hobbies</font></h2>
+    <label><input type="checkbox" name="hobby" value="reading"> Reading</label><br>
+    <label><input type="checkbox" name="hobby" value="music"> Music</label><br>
+    <label><input type="checkbox" name="hobby" value="sports"> Sports</label>
+
+    <br><br>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Clear">
+    <input type="button" value="Click">
+  </form>
+
+  <footer>
+    <p>Written by: <b>The Easy Learn Academy</b>2026</p>
+  </footer>
+
+</body>
+</html>
